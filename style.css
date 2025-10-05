@@ -1,0 +1,127 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container {
+    width: 100%;
+    max-width: 420px;
+    background: rgba(255,255,255,0.15);
+    padding: 32px 24px 24px 24px;
+    border-radius: 18px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.18);
+}
+h1 {
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+    text-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+#todo-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+#todo-input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background: rgba(255,255,255,0.7);
+    font-size: 1rem;
+    outline: none;
+}
+button {
+    padding: 8px 16px;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+button:hover {
+    background: linear-gradient(90deg, #764ba2 0%, #667eea 100%);
+}
+#todo-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+#todo-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+    transition: background 0.2s;
+}
+#todo-list li:last-child {
+    border-bottom: none;
+}
+.todo-text {
+    flex: 1;
+    font-size: 1rem;
+    color: #fff;
+    margin-right: 10px;
+    word-break: break-word;
+    transition: color 0.2s;
+}
+.completed .todo-text {
+    text-decoration: line-through;
+    color: #bdbdbd;
+}
+.action-btns {
+    display: flex;
+    gap: 6px;
+}
+.delete-btn, .edit-btn, .complete-btn {
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+.delete-btn:hover {
+    background: #dc3545;
+}
+.edit-btn:hover {
+    background: #ffc107;
+    color: #333;
+}
+.complete-btn:hover {
+    background: #28a745;
+}
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+.filters button {
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 12px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background 0.2s;
+}
+.filters button.active {
+    background: #764ba2;
+}
